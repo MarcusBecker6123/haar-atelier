@@ -1,0 +1,6 @@
+{
+  "name": "Haar Atelier Schrozberg",
+  "description": "Moderne Webseite für das Haar Atelier Tatjana Zlojutro in Schrozberg",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
